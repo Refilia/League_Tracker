@@ -1,0 +1,5 @@
+# Core dependency
+requests>=2.31
+
+# Optional: enables item icons in the GUI. The app runs fine without it.
+Pillow>=10.0
